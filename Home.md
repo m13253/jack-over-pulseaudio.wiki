@@ -1,4 +1,4 @@
-Installing dependencies
+## Installing dependencies
 
 You might need to install libjack headers. E.g.:
 ```
